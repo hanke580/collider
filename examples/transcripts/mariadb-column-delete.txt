@@ -1,0 +1,75 @@
+# transcript of mariadb-column-delete.sql, run 2026-11-30 08:57:22 UTC
+# server: 13.0.2-MariaDB-ubu2604 (mariadb.org binary distribution) at 127.0.0.1:33406; global sql_mode: STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+# every session below is a new connection to an empty scratch database; autocommit is on
+-- MariaDB: COLUMN_DELETE with column number 2^32 + 1 removes stored dynamic column 1 (MDEV-41572)
+
+===== session: 1: setup, controls, trigger (a new connection) =====
+MariaDB> SELECT @@SESSION.sql_mode;
++-------------------------------------------------------------------------------------------+
+| @@SESSION.sql_mode                                                                        |
++-------------------------------------------------------------------------------------------+
+| STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION |
++-------------------------------------------------------------------------------------------+
+1 row in set
+  warnings: none
+MariaDB> CREATE TABLE t (id INT PRIMARY KEY, doc BLOB) ENGINE=InnoDB;
+Query OK, 0 rows affected
+  warnings: none
+MariaDB> INSERT INTO t VALUES (1, COLUMN_CREATE(1, 'a', 2, 'b')), (2, COLUMN_CREATE(1, 'a', 2, 'b')), (3, COLUMN_CREATE(1, 'a', 2, 'b'));
+Query OK, 3 rows affected
+  warnings: none
+MariaDB> SELECT id, COLUMN_LIST(doc) AS columns, COLUMN_GET(doc, 1 AS CHAR) AS c1, COLUMN_GET(doc, 2 AS CHAR) AS c2 FROM t;
++----+---------+----+----+
+| id | columns | c1 | c2 |
++----+---------+----+----+
+| 1  | `1`,`2` | a  | b  |
+| 2  | `1`,`2` | a  | b  |
+| 3  | `1`,`2` | a  | b  |
++----+---------+----+----+
+3 rows in set
+  warnings: none
+-- in-range control: deleting column 2 removes column 2
+MariaDB> UPDATE t SET doc = COLUMN_DELETE(doc, 2) WHERE id = 1;
+Query OK, 1 row affected
+  warnings: none
+-- controls: column numbers above the documented maximum 65535 are rejected
+MariaDB> UPDATE t SET doc = COLUMN_DELETE(doc, 65536) WHERE id = 2;
+ERROR 1921 (22007): Illegal value used as argument of dynamic column function
+  warnings: Error 1921: Illegal value used as argument of dynamic column function
+MariaDB> UPDATE t SET doc = COLUMN_DELETE(doc, 4294967295) WHERE id = 2;
+ERROR 1921 (22007): Illegal value used as argument of dynamic column function
+  warnings: Error 1921: Illegal value used as argument of dynamic column function
+-- control: a column that does not exist changes nothing
+MariaDB> UPDATE t SET doc = COLUMN_DELETE(doc, 3) WHERE id = 2;
+Query OK, 0 rows affected
+  warnings: none
+-- trigger: 4294967297 = 2^32 + 1
+MariaDB> UPDATE t SET doc = COLUMN_DELETE(doc, 4294967297) WHERE id = 3;
+Query OK, 1 row affected
+  warnings: none
+MariaDB> SHOW WARNINGS;
+Empty set
+MariaDB> COMMIT;
+Query OK, 0 rows affected
+  warnings: none
+
+===== session: 2: read back (a new connection) =====
+MariaDB> SELECT id, COLUMN_LIST(doc) AS columns, COLUMN_GET(doc, 1 AS CHAR) AS c1, COLUMN_GET(doc, 2 AS CHAR) AS c2, COLUMN_JSON(doc) AS json FROM t;
++----+---------+------+------+-------------------+
+| id | columns | c1   | c2   | json              |
++----+---------+------+------+-------------------+
+| 1  | `1`     | a    | NULL | {"1":"a"}         |
+| 2  | `1`,`2` | a    | b    | {"1":"a","2":"b"} |
+| 3  | `2`     | NULL | b    | {"2":"b"}         |
++----+---------+------+------+-------------------+
+3 rows in set
+  warnings: none
+-- downstream: rows that still have column 1
+MariaDB> SELECT COUNT(*) AS rows_with_column_1 FROM t WHERE COLUMN_EXISTS(doc, 1);
++--------------------+
+| rows_with_column_1 |
++--------------------+
+| 2                  |
++--------------------+
+1 row in set
+  warnings: none

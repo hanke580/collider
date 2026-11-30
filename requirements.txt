@@ -1,0 +1,4 @@
+# The drivers of the paper's runs. SQLite, DuckDB and ClickHouse need none (a shell binary, HTTP).
+PyMySQL==1.2.4            # MySQL, MariaDB, TiDB, Doris, StarRocks, Databend
+psycopg2-binary==2.9.13   # PostgreSQL, CockroachDB, Materialize
+requests==2.34.2          # ClickHouse (HTTP)

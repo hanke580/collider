@@ -1,0 +1,5 @@
+# Only for the engines that need them (the versions of the paper's runs).
+pymonetdb==1.9.1          # MonetDB
+neo4j==6.4.1              # Neo4j (Bolt)
+pymongo==4.18.3           # MongoDB
+# datafusion and pyarrow  # Apache DataFusion (the Python package is the engine under test: pin the version to test)

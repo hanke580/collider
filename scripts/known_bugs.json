@@ -1,0 +1,5279 @@
+{
+ "about": "The alarms of the paper's runs that point to one of the new narrowing bugs of its bug table, by alarm id (the id that `python3 -m collider report` prints). An alarm of the MySQL family names each engine's own report. scripts/known_bugs.py lists the bugs among the alarms of a run record.",
+ "alarms": {
+  "C004ed336": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODATETIME64",
+    "arg 1"
+   ]
+  },
+  "C01a06fa8": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "QUANTILE",
+    "arg 0"
+   ]
+  },
+  "C01dda5c7": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "' #-#-{v}'"
+   ]
+  },
+  "C025ff60e": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "SQL_SUB",
+    "arg 0"
+   ]
+  },
+  "C02c06354": {
+   "bugs": [
+    {
+     "bug": "NJ14056",
+     "engine": "neo4j"
+    }
+   ],
+   "key": [
+    "neo4j",
+    "clause",
+    "shortestPath maximum"
+   ]
+  },
+  "C03189a4f": {
+   "bugs": [
+    {
+     "bug": "SL4e37c4",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "DTOSTR",
+    "arg 1"
+   ]
+  },
+  "C0333ba4f": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTWEEKS",
+    "arg 1"
+   ]
+  },
+  "C0343d64b": {
+   "bugs": [
+    {
+     "bug": "TI71996",
+     "engine": "tidb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TRUNCATE",
+    "arg 1"
+   ]
+  },
+  "C03ad3223": {
+   "bugs": [
+    {
+     "bug": "MY121523",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42320",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_INTERIORRINGN",
+    "arg 1"
+   ]
+  },
+  "C045991c2": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_ADD",
+    "arg 1"
+   ]
+  },
+  "C04b53c71": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ROUND",
+    "arg 1"
+   ]
+  },
+  "C05d293f0": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOMFROMWKB",
+    "arg 1"
+   ]
+  },
+  "C084a2bf3": {
+   "bugs": [
+    {
+     "bug": "SL4e37c4",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "DECIMAL_EXP",
+    "arg 1"
+   ]
+  },
+  "C0952c2b4": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL32",
+    "arg 1"
+   ]
+  },
+  "C0a054945": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUBTIME",
+    "arg 1"
+   ]
+  },
+  "C0a14a546": {
+   "bugs": [
+    {
+     "bug": "CT20683",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "GENERATE_SERIES",
+    "arg 0"
+   ]
+  },
+  "C0a7bf1fe": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL32ORDEFAULT",
+    "arg 1"
+   ]
+  },
+  "C0ac03071": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v} #'"
+   ]
+  },
+  "C0b20475c": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDYEARS",
+    "arg 1"
+   ]
+  },
+  "C0b8a23ae": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_NUMBER",
+    "arg 2"
+   ]
+  },
+  "C0bb91f43": {
+   "bugs": [
+    {
+     "bug": "TI71543",
+     "engine": "tidb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "LEFT",
+    "arg 1"
+   ]
+  },
+  "C0c3c2767": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "BITSLICE",
+    "arg 1"
+   ]
+  },
+  "C0d4239d1": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:#:{v}.'"
+   ]
+  },
+  "C0d733a30": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 5"
+   ]
+  },
+  "C0e4abb75": {
+   "bugs": [
+    {
+     "bug": "MY121510",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD41546",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "CONV",
+    "arg 2"
+   ]
+  },
+  "C0e6d0d73": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_SEC",
+    "arg 1"
+   ]
+  },
+  "C0fe65e07": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#-{v}-#'"
+   ]
+  },
+  "C10d8000a": {
+   "bugs": [
+    {
+     "bug": "TD35809",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "TO_CHAR",
+    "arg 0"
+   ]
+  },
+  "C1146327f": {
+   "bugs": [
+    {
+     "bug": "SV139993",
+     "engine": "mongodb"
+    }
+   ],
+   "key": [
+    "mongodb",
+    "setting",
+    "monotonic",
+    "2147483648"
+   ]
+  },
+  "C1298d053": {
+   "bugs": [
+    {
+     "bug": "PG19743",
+     "engine": "postgres"
+    }
+   ],
+   "key": [
+    "postgres",
+    "digits in a string",
+    "'$#$rounds={v}$toolongsaltstring'"
+   ]
+  },
+  "C1379bdc3": {
+   "bugs": [
+    {
+     "bug": "SLce1b54",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "pragma",
+    "readback-collision",
+    "2147483648"
+   ]
+  },
+  "C13e45f7b": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#-{v}/#'"
+   ]
+  },
+  "C13f65538": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 6"
+   ]
+  },
+  "C146396fc": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:{v}'"
+   ]
+  },
+  "C18856054": {
+   "bugs": [
+    {
+     "bug": "CT20684",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "digits in a string",
+    "'{v} ms'"
+   ]
+  },
+  "C18b4f9a9": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOGRAPHYFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C1b85bf20": {
+   "bugs": [
+    {
+     "bug": "ES167389",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "MEDIAN_ABSOLUTE_DEVIATION",
+    "arg 0"
+   ]
+  },
+  "C1be30fc1": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:{v}:#'"
+   ]
+  },
+  "C200df611": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_SUBSTR",
+    "arg 2"
+   ]
+  },
+  "C20f4ec95": {
+   "bugs": [
+    {
+     "bug": "TD35814",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "LAG",
+    "arg 2"
+   ]
+  },
+  "C21028ce0": {
+   "bugs": [
+    {
+     "bug": "LV1363",
+     "engine": "leveldb"
+    }
+   ],
+   "key": [
+    "leveldb",
+    "storage",
+    "value size (none, constant fill)"
+   ]
+  },
+  "C2159f1eb": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIME_FORMAT",
+    "arg 0"
+   ]
+  },
+  "C21a324b4": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SURROUND",
+    "arg 1"
+   ]
+  },
+  "C22047816": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#-#-{v}'"
+   ]
+  },
+  "C22f4f4af": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTRINGUTF8",
+    "arg 1"
+   ]
+  },
+  "C23b8bf46": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDMONTHS",
+    "arg 1"
+   ]
+  },
+  "C23dd63f2": {
+   "bugs": [
+    {
+     "bug": "MD41547",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUBSTRING",
+    "arg 2"
+   ]
+  },
+  "C23ec7ef6": {
+   "bugs": [
+    {
+     "bug": "MD42343",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121805",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'/a/c[{v}]'"
+   ]
+  },
+  "C24b8bfec": {
+   "bugs": [
+    {
+     "bug": "CH125944",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "JSONEXTRACTFLOATCASEINSENSITIVE",
+    "arg 1"
+   ]
+  },
+  "C26d54329": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_REPLACE",
+    "arg 3"
+   ]
+  },
+  "C26f71d67": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TO_NUMBER",
+    "arg 3"
+   ]
+  },
+  "C29ba663b": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTRING",
+    "arg 2"
+   ]
+  },
+  "C29ecf8c3": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "BYTESLICE",
+    "arg 1"
+   ]
+  },
+  "C2ded5365": {
+   "bugs": [
+    {
+     "bug": "TD35812",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "NCHAR",
+    "arg 0"
+   ]
+  },
+  "C2e995f53": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPADD",
+    "arg 0"
+   ]
+  },
+  "C2f267e0f": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TOTIME64",
+    "arg 1"
+   ]
+  },
+  "C3114da18": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "DATE_SUB",
+    "arg 1"
+   ]
+  },
+  "C316758fc": {
+   "bugs": [
+    {
+     "bug": "MY121508",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42304",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "statement",
+    "interval",
+    "SELECT"
+   ]
+  },
+  "C34bf0461": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "digits in a string",
+    "'{v}.#'"
+   ]
+  },
+  "C35d2e359": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "RIGHTUTF8",
+    "arg 1"
+   ]
+  },
+  "C36cba595": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "DAYNAME",
+    "arg 0"
+   ]
+  },
+  "C3741c429": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "digits in a string",
+    "'%.{v}g'"
+   ]
+  },
+  "C377a9f68": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTQUARTERS",
+    "arg 1"
+   ]
+  },
+  "C37e62f1d": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_DECIMAL",
+    "arg 3"
+   ]
+  },
+  "C39981dcd": {
+   "bugs": [
+    {
+     "bug": "CT20682",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "statement",
+    "limit",
+    "SELECT"
+   ]
+  },
+  "C3a01ecb6": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "DAY",
+    "arg 0"
+   ]
+  },
+  "C3ad23336": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'-{v}:#:#'"
+   ]
+  },
+  "C3bf3f202": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 9"
+   ]
+  },
+  "C3c9c77f9": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTLEFT",
+    "arg 5"
+   ]
+  },
+  "C3d876c65": {
+   "bugs": [
+    {
+     "bug": "DR68123",
+     "engine": "doris"
+    }
+   ],
+   "key": [
+    "doris",
+    "accumulator",
+    "SUM DECIMAL"
+   ]
+  },
+  "C4256a192": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "OVERLAY",
+    "arg 2"
+   ]
+  },
+  "C42da5043": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOGFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C42f1741b": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOMFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C4306734f": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "BYTESLICE",
+    "arg 2"
+   ]
+  },
+  "C4338ffdb": {
+   "bugs": [
+    {
+     "bug": "CT20682",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "statement",
+    "offset",
+    "SELECT"
+   ]
+  },
+  "C43861a2a": {
+   "bugs": [
+    {
+     "bug": "MD42371",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "LEAD",
+    "arg 1"
+   ]
+  },
+  "C4567fac6": {
+   "bugs": [
+    {
+     "bug": "MY121806",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "YEARWEEK",
+    "arg 1"
+   ]
+  },
+  "C457b2c82": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'# # {v}'"
+   ]
+  },
+  "C469e8ba1": {
+   "bugs": [
+    {
+     "bug": "MY121523",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42320",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_POINTN",
+    "arg 1"
+   ]
+  },
+  "C4814043a": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "DATE_ADD",
+    "arg 1"
+   ]
+  },
+  "C4824e8a6": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODATETIME",
+    "arg 1"
+   ]
+  },
+  "C49139b4b": {
+   "bugs": [
+    {
+     "bug": "MY121511",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42305",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "FORMAT",
+    "arg 1"
+   ]
+  },
+  "C49c79d62": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTR",
+    "arg 0"
+   ]
+  },
+  "C4c2be0ee": {
+   "bugs": [
+    {
+     "bug": "NJ14057",
+     "engine": "neo4j"
+    }
+   ],
+   "key": [
+    "neo4j",
+    "clause",
+    "path selector SHORTEST k"
+   ]
+  },
+  "C4de5fe03": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_SEC",
+    "arg 0"
+   ]
+  },
+  "C4ffd31c8": {
+   "bugs": [
+    {
+     "bug": "MD42370",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_GEOHASH",
+    "arg 2"
+   ]
+  },
+  "C502081a6": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOMETRYFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C515ebcd8": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_MIN",
+    "arg 0"
+   ]
+  },
+  "C5256a4c9": {
+   "bugs": [
+    {
+     "bug": "ES167389",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "MEDIAN_ABSOLUTE_DEVIATION",
+    "arg 2"
+   ]
+  },
+  "C53ca89ab": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIME64",
+    "arg 0"
+   ]
+  },
+  "C54fc2fe6": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_POLYGON",
+    "arg 1"
+   ]
+  },
+  "C552926c6": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "digits in a string",
+    "'|%{v}.#c|'"
+   ]
+  },
+  "C55863952": {
+   "bugs": [
+    {
+     "bug": "CH134315",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYRESIZE",
+    "arg 4"
+   ]
+  },
+  "C56daf1dd": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "OVERLAYUTF8",
+    "arg 2"
+   ]
+  },
+  "C580766be": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}-#-#'"
+   ]
+  },
+  "C5a55251c": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_CREATE",
+    "arg 0"
+   ]
+  },
+  "C5a841406": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SECOND",
+    "arg 0"
+   ]
+  },
+  "C5b6d1d73": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 2"
+   ]
+  },
+  "C5bbbf5f1": {
+   "bugs": [
+    {
+     "bug": "MD42323",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "AVG",
+    "arg 0"
+   ]
+  },
+  "C5e1fed01": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTRING",
+    "arg 1"
+   ]
+  },
+  "C5f7e2a79": {
+   "bugs": [
+    {
+     "bug": "SL9c3a6c",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "HIGHLIGHT",
+    "arg 1"
+   ]
+  },
+  "C5fc1c4b1": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL256ORDEFAULT",
+    "arg 1"
+   ]
+  },
+  "C60029e35": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_POINTFROMWKB",
+    "arg 1"
+   ]
+  },
+  "C60f7321f": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:#:{v}'"
+   ]
+  },
+  "C62bc3d84": {
+   "bugs": [
+    {
+     "bug": "MY121876",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'+#:{v}'"
+   ]
+  },
+  "C6359aae6": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIME",
+    "arg 0"
+   ]
+  },
+  "C63ef6cbd": {
+   "bugs": [
+    {
+     "bug": "TD35814",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "LEAD",
+    "arg 2"
+   ]
+  },
+  "C664426c2": {
+   "bugs": [
+    {
+     "bug": "LV1363",
+     "engine": "leveldb"
+    }
+   ],
+   "key": [
+    "leveldb",
+    "storage",
+    "value size (snappy, random fill)"
+   ]
+  },
+  "C664c08b9": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v}-#-#'"
+   ]
+  },
+  "C66589efb": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_ADD",
+    "arg 3"
+   ]
+  },
+  "C675f5b2d": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODATETIME64ORDEFAULT",
+    "arg 1"
+   ]
+  },
+  "C67acce24": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTRING",
+    "arg 0"
+   ]
+  },
+  "C683cd487": {
+   "bugs": [
+    {
+     "bug": "MY121508",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42304",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ADDDATE",
+    "arg 1"
+   ]
+  },
+  "C691391b2": {
+   "bugs": [
+    {
+     "bug": "CH134315",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYRESIZE",
+    "arg 1"
+   ]
+  },
+  "C691b6d75": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDWEEKS",
+    "arg 1"
+   ]
+  },
+  "C691e0824": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "ZEROTH_STATE",
+    "arg 1"
+   ]
+  },
+  "C6b5e42c3": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTRING",
+    "arg 0"
+   ]
+  },
+  "C6bf7354e": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}:#:#'"
+   ]
+  },
+  "C6c3743a6": {
+   "bugs": [
+    {
+     "bug": "CH125944",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "JSONEXTRACTRAWCASEINSENSITIVE",
+    "arg 1"
+   ]
+  },
+  "C6d3fd0f6": {
+   "bugs": [
+    {
+     "bug": "MD41571",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_GEOMFROMGEOJSON",
+    "arg 2"
+   ]
+  },
+  "C6d8199ba": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "NULLIF",
+    "arg 0"
+   ]
+  },
+  "C6da8ffea": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v}'"
+   ]
+  },
+  "C6ea9cbea": {
+   "bugs": [
+    {
+     "bug": "SV139993",
+     "engine": "mongodb"
+    }
+   ],
+   "key": [
+    "mongodb",
+    "setting",
+    "wrap",
+    "2147483648"
+   ]
+  },
+  "C70f4956f": {
+   "bugs": [
+    {
+     "bug": "SL331b69",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "vtab-storage",
+    "rtree_i32"
+   ]
+  },
+  "C738a2700": {
+   "bugs": [
+    {
+     "bug": "ES167390",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "TBUCKET",
+    "arg 0"
+   ]
+  },
+  "C73b4215a": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "DATESUB",
+    "arg 1"
+   ]
+  },
+  "C7448179b": {
+   "bugs": [
+    {
+     "bug": "SL4e37c4",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "SQLITE_COMPILEOPTION_GET",
+    "arg 0"
+   ]
+  },
+  "C772e62b4": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTRING_INDEX",
+    "arg 2"
+   ]
+  },
+  "C78d069b9": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "MEDIAN",
+    "arg 0"
+   ]
+  },
+  "C795da882": {
+   "bugs": [
+    {
+     "bug": "LV1362",
+     "engine": "leveldb"
+    }
+   ],
+   "key": [
+    "leveldb",
+    "crash",
+    "key size (snappy, random fill)"
+   ]
+  },
+  "C7978ec5a": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_MAKEENVELOPE",
+    "arg 4"
+   ]
+  },
+  "C7a291b4a": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_RELATE",
+    "arg 2"
+   ]
+  },
+  "C7a64032e": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIMESTAMP_ADD",
+    "arg 1"
+   ]
+  },
+  "C7aa9e6ec": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "MASK_PARTIAL",
+    "arg 1"
+   ]
+  },
+  "C7bcbfe31": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "DATETIME64",
+    "arg 0"
+   ]
+  },
+  "C7d644309": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL128ORZERO",
+    "arg 1"
+   ]
+  },
+  "C7d9b127a": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "LEFTUTF8",
+    "arg 1"
+   ]
+  },
+  "C7e27e94d": {
+   "bugs": [
+    {
+     "bug": "CH134315",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYRESIZE",
+    "arg 3"
+   ]
+  },
+  "C7e2eb04e": {
+   "bugs": [
+    {
+     "bug": "MD42343",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121805",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'/a//@x[{v}]'"
+   ]
+  },
+  "C7e53e311": {
+   "bugs": [
+    {
+     "bug": "SLe4de18",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "GEOPOLY_REGULAR",
+    "arg 3"
+   ]
+  },
+  "C7ecf7ef6": {
+   "bugs": [
+    {
+     "bug": "MD42306",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121803",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "statement",
+    "ddl",
+    "ALTER"
+   ]
+  },
+  "C7f2d070f": {
+   "bugs": [
+    {
+     "bug": "MD41547",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUBSTR",
+    "arg 2"
+   ]
+  },
+  "C80b60987": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v}/DECEMBER '"
+   ]
+  },
+  "C81dd51b1": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTR",
+    "arg 2"
+   ]
+  },
+  "C82c7c1b5": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TO_NUMERIC",
+    "arg 3"
+   ]
+  },
+  "C8340ac50": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDQUARTERS",
+    "arg 1"
+   ]
+  },
+  "C84c21a18": {
+   "bugs": [
+    {
+     "bug": "LV1360",
+     "engine": "leveldb"
+    }
+   ],
+   "key": [
+    "leveldb",
+    "storage",
+    "value size (snappy, constant fill)"
+   ]
+  },
+  "C85618bd4": {
+   "bugs": [
+    {
+     "bug": "MY121524",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_TRANSFORM",
+    "arg 1"
+   ]
+  },
+  "C865b7f75": {
+   "bugs": [
+    {
+     "bug": "MY121523",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42320",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_GEOMETRYN",
+    "arg 1"
+   ]
+  },
+  "C86ca6922": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'#-AD:{v} #'"
+   ]
+  },
+  "C86cd11e5": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "statement",
+    "interval",
+    "SELECT"
+   ]
+  },
+  "C873717e8": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TRUNCATE",
+    "arg 1"
+   ]
+  },
+  "C8741e8ec": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL128",
+    "arg 1"
+   ]
+  },
+  "C87fd6338": {
+   "bugs": [
+    {
+     "bug": "CH125944",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "JSONEXTRACTSTRINGCASEINSENSITIVE",
+    "arg 1"
+   ]
+  },
+  "C88131a0d": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "RIGHT",
+    "arg 1"
+   ]
+  },
+  "C882b884a": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "NAME_CONST",
+    "arg 1"
+   ]
+  },
+  "C899c739a": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTLEFT",
+    "arg 1"
+   ]
+  },
+  "C89e747bd": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "FROMMODIFIEDJULIANDAYORNULL",
+    "arg 0"
+   ]
+  },
+  "C8adc1c08": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_NUMERIC",
+    "arg 2"
+   ]
+  },
+  "C8b5b61da": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "LEFT",
+    "arg 1"
+   ]
+  },
+  "C8b917907": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "SQL_ADD",
+    "arg 0"
+   ]
+  },
+  "C8c0399d6": {
+   "bugs": [
+    {
+     "bug": "TD35810",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "statement",
+    "limit",
+    "SELECT"
+   ]
+  },
+  "C8c69935e": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TO_DECIMAL",
+    "arg 3"
+   ]
+  },
+  "C8ce1c14d": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL64",
+    "arg 1"
+   ]
+  },
+  "C8cf79907": {
+   "bugs": [
+    {
+     "bug": "MD42323",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUM",
+    "arg 0"
+   ]
+  },
+  "C8e1bc817": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL32ORZERO",
+    "arg 1"
+   ]
+  },
+  "C8f248746": {
+   "bugs": [
+    {
+     "bug": "MD41571",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ST_GEOMFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C90c7217c": {
+   "bugs": [
+    {
+     "bug": "TD35811",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "EXTEND",
+    "arg 0"
+   ]
+  },
+  "C914d4a11": {
+   "bugs": [
+    {
+     "bug": "NJ14057",
+     "engine": "neo4j"
+    }
+   ],
+   "key": [
+    "neo4j",
+    "clause",
+    "path selector ANY k"
+   ]
+  },
+  "C920b0b74": {
+   "bugs": [
+    {
+     "bug": "CH132273",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "CONV",
+    "arg 1"
+   ]
+  },
+  "C92610576": {
+   "bugs": [
+    {
+     "bug": "CH125948",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ICEBERGTRUNCATE",
+    "arg 1"
+   ]
+  },
+  "C9278889e": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}/#-#'"
+   ]
+  },
+  "C935052f0": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTR",
+    "arg 1"
+   ]
+  },
+  "C93e69c4f": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL64ORDEFAULT",
+    "arg 1"
+   ]
+  },
+  "C940606c5": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTMONTHS",
+    "arg 1"
+   ]
+  },
+  "C94ad2251": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTRINGUTF8",
+    "arg 2"
+   ]
+  },
+  "C95f43f4a": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDSECONDS",
+    "arg 1"
+   ]
+  },
+  "C9600b5c1": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}:#.#'"
+   ]
+  },
+  "C964d7bf0": {
+   "bugs": [
+    {
+     "bug": "MD41547",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "MID",
+    "arg 2"
+   ]
+  },
+  "C96503729": {
+   "bugs": [
+    {
+     "bug": "MD41571",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "GEOMFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "C96a2f93a": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTRIGHT",
+    "arg 8"
+   ]
+  },
+  "C9831d336": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_DECIMAL",
+    "arg 2"
+   ]
+  },
+  "C9964ac1d": {
+   "bugs": [
+    {
+     "bug": "CT20684",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "digits in a string",
+    "'{v} second'"
+   ]
+  },
+  "C9a7acd91": {
+   "bugs": [
+    {
+     "bug": "SL4e37c4",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "DECIMAL_POW2",
+    "arg 0"
+   ]
+  },
+  "C9a93d7d8": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}:#:#.'"
+   ]
+  },
+  "C9b73cac1": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "GENERATE_SERIES",
+    "arg 0"
+   ]
+  },
+  "C9d01e122": {
+   "bugs": [
+    {
+     "bug": "MY121806",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "WEEK",
+    "arg 1"
+   ]
+  },
+  "C9d76d87b": {
+   "bugs": [
+    {
+     "bug": "ES167389",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "MEDIAN_ABSOLUTE_DEVIATION",
+    "arg 3"
+   ]
+  },
+  "C9d9091ed": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_COLLECTIONEXTRACT",
+    "arg 1"
+   ]
+  },
+  "C9e43a6a4": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUBTIME",
+    "arg 0"
+   ]
+  },
+  "C9f0350a3": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTDAYS",
+    "arg 1"
+   ]
+  },
+  "C9f505d92": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_SUBSTR",
+    "arg 3"
+   ]
+  },
+  "Ca02fad3d": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TRUNC",
+    "arg 1"
+   ]
+  },
+  "Ca076edf0": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 1"
+   ]
+  },
+  "Ca11fa41b": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_TRANSFORM",
+    "arg 1"
+   ]
+  },
+  "Ca1c8d215": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ADDTIME",
+    "arg 0"
+   ]
+  },
+  "Ca230a2b1": {
+   "bugs": [
+    {
+     "bug": "SL81db45",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "SNIPPET",
+    "arg 4"
+   ]
+  },
+  "Ca2dba509": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:{v}.#'"
+   ]
+  },
+  "Ca302530a": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TOINTERVALSECOND",
+    "arg 0"
+   ]
+  },
+  "Ca376a44f": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "digits in a string",
+    "'%.{v}e'"
+   ]
+  },
+  "Ca3ba05c1": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ADDTIME",
+    "arg 1"
+   ]
+  },
+  "Ca4423c23": {
+   "bugs": [
+    {
+     "bug": "ES167389",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "MEDIAN_ABSOLUTE_DEVIATION",
+    "arg 1"
+   ]
+  },
+  "Ca49a20b0": {
+   "bugs": [
+    {
+     "bug": "MD41570",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "EXPORT_SET",
+    "arg 4"
+   ]
+  },
+  "Ca511b316": {
+   "bugs": [
+    {
+     "bug": "TI71995",
+     "engine": "tidb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SPACE",
+    "arg 0"
+   ]
+  },
+  "Ca56a7ee7": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIME_TO_SEC",
+    "arg 0"
+   ]
+  },
+  "Ca5d4dcfc": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}  #:#'"
+   ]
+  },
+  "Ca6f9a248": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_HOUR",
+    "arg 1"
+   ]
+  },
+  "Ca73d8874": {
+   "bugs": [
+    {
+     "bug": "MD42321",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121804",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "statement",
+    "set",
+    "SET"
+   ]
+  },
+  "Ca7d4c0b7": {
+   "bugs": [
+    {
+     "bug": "MY121510",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD41546",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "CONV",
+    "arg 1"
+   ]
+  },
+  "Ca7dc8693": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL32ORNULL",
+    "arg 1"
+   ]
+  },
+  "Ca82e4c0f": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_HOUR",
+    "arg 0"
+   ]
+  },
+  "Ca895c5d8": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "MID",
+    "arg 1"
+   ]
+  },
+  "Ca8f56a6a": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_DELETE",
+    "arg 3"
+   ]
+  },
+  "Ca9fd9b31": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "digits in a string",
+    "'%.{v}f'"
+   ]
+  },
+  "Caa6774fb": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "DAYOFYEAR",
+    "arg 0"
+   ]
+  },
+  "Cacd809fb": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#-#-{v} '"
+   ]
+  },
+  "Caceacbdc": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "DATEADD",
+    "arg 1"
+   ]
+  },
+  "Cae782ffd": {
+   "bugs": [
+    {
+     "bug": "SLc361e0",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "pragma",
+    "readback-bool",
+    "256"
+   ]
+  },
+  "Caf44a968": {
+   "bugs": [
+    {
+     "bug": "SV139993",
+     "engine": "mongodb"
+    }
+   ],
+   "key": [
+    "mongodb",
+    "setting",
+    "readback-collision",
+    "2147483648"
+   ]
+  },
+  "Cb0823219": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "DAYOFWEEK",
+    "arg 0"
+   ]
+  },
+  "Cb1317402": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_INSTR",
+    "arg 3"
+   ]
+  },
+  "Cb15d4b1e": {
+   "bugs": [
+    {
+     "bug": "CH125945",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "INTEXP10",
+    "arg 0"
+   ]
+  },
+  "Cb16a2e4c": {
+   "bugs": [
+    {
+     "bug": "CH125944",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "JSONEXTRACTUINTCASEINSENSITIVE",
+    "arg 1"
+   ]
+  },
+  "Cb19c5a57": {
+   "bugs": [
+    {
+     "bug": "TI71995",
+     "engine": "tidb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REPEAT",
+    "arg 1"
+   ]
+  },
+  "Cb32ee5fb": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "' {v}-#-#'"
+   ]
+  },
+  "Cb3619c3c": {
+   "bugs": [
+    {
+     "bug": "SL0ee3d0",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "roundtrip",
+    "char/unicode"
+   ]
+  },
+  "Cb40581f0": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTSECONDS",
+    "arg 1"
+   ]
+  },
+  "Cb4e0cd85": {
+   "bugs": [
+    {
+     "bug": "SL1653f7",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "statement",
+    "values",
+    "REPLACE"
+   ]
+  },
+  "Cb5a3aab1": {
+   "bugs": [
+    {
+     "bug": "CH125947",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIMESLOTS",
+    "arg 2"
+   ]
+  },
+  "Cb5f9d6ed": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBTRACTYEARS",
+    "arg 1"
+   ]
+  },
+  "Cb612a69a": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "PRINTF",
+    "arg 1"
+   ]
+  },
+  "Cb6968403": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTLEFT",
+    "arg 6"
+   ]
+  },
+  "Cb8c93b0b": {
+   "bugs": [
+    {
+     "bug": "ES167389",
+     "engine": "elasticsearch"
+    }
+   ],
+   "key": [
+    "elasticsearch",
+    "TO_INTEGER",
+    "arg 0"
+   ]
+  },
+  "Cb9dc8296": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v} '"
+   ]
+  },
+  "Cbb4b64c0": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'# {v}'"
+   ]
+  },
+  "Cbb545b38": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}  #'"
+   ]
+  },
+  "Cbd3dc58b": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'#-#-{v}'"
+   ]
+  },
+  "Cbd435422": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIMESTAMPADD",
+    "arg 1"
+   ]
+  },
+  "Cbddb9f77": {
+   "bugs": [
+    {
+     "bug": "MY121512",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "ELT",
+    "arg 0"
+   ]
+  },
+  "Cbdf80903": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_INSTR",
+    "arg 2"
+   ]
+  },
+  "Cbe69b916": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "digits in a string",
+    "'store.books.[{v}]..author'"
+   ]
+  },
+  "Cbf197dc7": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v} # #'"
+   ]
+  },
+  "Cbf1a8028": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "PRINTF",
+    "arg 2"
+   ]
+  },
+  "Cbf375728": {
+   "bugs": [
+    {
+     "bug": "CH132273",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "CONV",
+    "arg 2"
+   ]
+  },
+  "Cc0c0b529": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "SUBSTR",
+    "arg 1"
+   ]
+  },
+  "Cc1f7800d": {
+   "bugs": [
+    {
+     "bug": "CH125944",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "JSONEXTRACTINTCASEINSENSITIVE",
+    "arg 1"
+   ]
+  },
+  "Cc2725915": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL128ORNULL",
+    "arg 1"
+   ]
+  },
+  "Cc3753372": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTLEFT",
+    "arg 8"
+   ]
+  },
+  "Cc3e979b6": {
+   "bugs": [
+    {
+     "bug": "MY121508",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42304",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "SUBDATE",
+    "arg 1"
+   ]
+  },
+  "Cc467a725": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "USWEEKOFYEAR",
+    "arg 0"
+   ]
+  },
+  "Cc5c28c70": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "OVERLAYUTF8",
+    "arg 3"
+   ]
+  },
+  "Cc5da49d3": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "digits in a string",
+    "'..name[{v}]'"
+   ]
+  },
+  "Cc6085ed7": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "digits in a string",
+    "'store.books..author[{v}]'"
+   ]
+  },
+  "Cc6942dcc": {
+   "bugs": [
+    {
+     "bug": "SL81db45",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "SNIPPET",
+    "arg 5"
+   ]
+  },
+  "Cc6e0d715": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "FROMMODIFIEDJULIANDAY",
+    "arg 0"
+   ]
+  },
+  "Cc76c110e": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "FROMUNIXTIMESTAMP64SECOND",
+    "arg 0"
+   ]
+  },
+  "Cc83277d8": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_GEOGFROMWKB",
+    "arg 1"
+   ]
+  },
+  "Cc9627d6c": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "digits in a string",
+    "'.book.[{v}]'"
+   ]
+  },
+  "Cc9dcd537": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL256ORNULL",
+    "arg 1"
+   ]
+  },
+  "Ccb8e7680": {
+   "bugs": [
+    {
+     "bug": "TD35808",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "MASK_PARTIAL",
+    "arg 2"
+   ]
+  },
+  "Ccc3a5efb": {
+   "bugs": [
+    {
+     "bug": "TD35815",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "statement",
+    "values",
+    "SELECT"
+   ]
+  },
+  "Ccdeb6ea0": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "DAYOFMONTH",
+    "arg 0"
+   ]
+  },
+  "Cce1c8a2b": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL64ORZERO",
+    "arg 1"
+   ]
+  },
+  "Ccf3dd01d": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "BITSLICE",
+    "arg 2"
+   ]
+  },
+  "Ccf6be4af": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "EPOCH_MS",
+    "arg 0"
+   ]
+  },
+  "Cd351166a": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL256ORZERO",
+    "arg 1"
+   ]
+  },
+  "Cd475204a": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIMEDIFF",
+    "arg 1"
+   ]
+  },
+  "Cd5507961": {
+   "bugs": [
+    {
+     "bug": "SL9c3a6c",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "SNIPPET",
+    "arg 1"
+   ]
+  },
+  "Cd5b0d333": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_CREATE",
+    "arg 2"
+   ]
+  },
+  "Cd851cd08": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_NUMBER",
+    "arg 3"
+   ]
+  },
+  "Cd9e7ce24": {
+   "bugs": [
+    {
+     "bug": "CH134315",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYRESIZE",
+    "arg 6"
+   ]
+  },
+  "Cdc003fe2": {
+   "bugs": [
+    {
+     "bug": "CT20685",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "statement",
+    "values",
+    "INSERT"
+   ]
+  },
+  "Cdd198fa0": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ROUNDBANKERS",
+    "arg 1"
+   ]
+  },
+  "Cdde4fd95": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL128ORDEFAULT",
+    "arg 1"
+   ]
+  },
+  "Cdde941fe": {
+   "bugs": [
+    {
+     "bug": "DB21107",
+     "engine": "databend"
+    }
+   ],
+   "key": [
+    "databend",
+    "TRY_TO_NUMERIC",
+    "arg 3"
+   ]
+  },
+  "Cddec4546": {
+   "bugs": [
+    {
+     "bug": "PG19743",
+     "engine": "postgres"
+    }
+   ],
+   "key": [
+    "postgres",
+    "digits in a string",
+    "'$#$rounds={v}$saltstringsaltstring'"
+   ]
+  },
+  "Cde31394e": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#/#-{v}'"
+   ]
+  },
+  "Cde63f7f4": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'-#:#:{v}'"
+   ]
+  },
+  "Cde859623": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "statement",
+    "select",
+    "SELECT"
+   ]
+  },
+  "Cdf9e2546": {
+   "bugs": [
+    {
+     "bug": "CR176134",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ST_POINTFROMTEXT",
+    "arg 1"
+   ]
+  },
+  "Ce018fc10": {
+   "bugs": [
+    {
+     "bug": "SL4e37c4",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "DECIMAL",
+    "arg 1"
+   ]
+  },
+  "Ce01c9f99": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIMESTAMP",
+    "arg 1"
+   ]
+  },
+  "Ce183c2dc": {
+   "bugs": [
+    {
+     "bug": "MY121509",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIMEDIFF",
+    "arg 0"
+   ]
+  },
+  "Ce1f3c0b2": {
+   "bugs": [
+    {
+     "bug": "SL1653f7",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "statement",
+    "values",
+    "WITH"
+   ]
+  },
+  "Ce21a8ec9": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_DELETE",
+    "arg 1"
+   ]
+  },
+  "Ce21f3d76": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}:#'"
+   ]
+  },
+  "Ce2a375bd": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "digits in a string",
+    "'DateTime#({v})'"
+   ]
+  },
+  "Ce2b00d2e": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ADDDAYS",
+    "arg 1"
+   ]
+  },
+  "Ce31b8355": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_CREATE",
+    "arg 14"
+   ]
+  },
+  "Ce3910afa": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "SQL_SUB",
+    "arg 1"
+   ]
+  },
+  "Ce5775189": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'#:{v}:#.'"
+   ]
+  },
+  "Ce6752eb4": {
+   "bugs": [
+    {
+     "bug": "CR176135",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "ROUND",
+    "arg 1"
+   ]
+  },
+  "Ce681b930": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "ZEROTH_STATE",
+    "arg 0"
+   ]
+  },
+  "Ce6b25be4": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIMESTAMP_SUB",
+    "arg 1"
+   ]
+  },
+  "Ce702d5d5": {
+   "bugs": [
+    {
+     "bug": "SLf8520d",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "FORMAT",
+    "arg 1"
+   ]
+  },
+  "Ce72207d7": {
+   "bugs": [
+    {
+     "bug": "MY121522",
+     "engine": "mysql"
+    },
+    {
+     "bug": "TI72038",
+     "engine": "tidb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "REGEXP_REPLACE",
+    "arg 4"
+   ]
+  },
+  "Ce783e298": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "FLOOR",
+    "arg 1"
+   ]
+  },
+  "Cea0963eb": {
+   "bugs": [
+    {
+     "bug": "CT20684",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "digits in a string",
+    "'{v} millisecond'"
+   ]
+  },
+  "Ceb2cefc0": {
+   "bugs": [
+    {
+     "bug": "CT20684",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "digits in a string",
+    "'-{v} second'"
+   ]
+  },
+  "Ceb771e34": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTRING",
+    "arg 1"
+   ]
+  },
+  "Ceb85eb76": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL64ORNULL",
+    "arg 1"
+   ]
+  },
+  "Cebe77deb": {
+   "bugs": [
+    {
+     "bug": "SLce1b54",
+     "engine": "sqlite"
+    }
+   ],
+   "key": [
+    "sqlite",
+    "pragma",
+    "monotonic",
+    "2147483648"
+   ]
+  },
+  "Cebf50b4e": {
+   "bugs": [
+    {
+     "bug": "CH132276",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "CEIL",
+    "arg 1"
+   ]
+  },
+  "Cec0034c2": {
+   "bugs": [
+    {
+     "bug": "MY121508",
+     "engine": "mysql"
+    },
+    {
+     "bug": "MD42304",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "TIMESTAMPADD",
+    "arg 1"
+   ]
+  },
+  "Cee2a9667": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 8"
+   ]
+  },
+  "Cf11c31c6": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTRIGHT",
+    "arg 1"
+   ]
+  },
+  "Cf17aea8e": {
+   "bugs": [
+    {
+     "bug": "MD41572",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "COLUMN_CREATE",
+    "arg 4"
+   ]
+  },
+  "Cf189b9e4": {
+   "bugs": [
+    {
+     "bug": "CH132274",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TIMESTAMPSUB",
+    "arg 1"
+   ]
+  },
+  "Cf24827a5": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "FILTER",
+    "arg 1"
+   ]
+  },
+  "Cf55c8e91": {
+   "bugs": [
+    {
+     "bug": "MY121513",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'-#:{v}:#'"
+   ]
+  },
+  "Cf63cd505": {
+   "bugs": [
+    {
+     "bug": "MN8063",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "digits in a string",
+    "'..books..author[{v}]'"
+   ]
+  },
+  "Cf7b67a84": {
+   "bugs": [
+    {
+     "bug": "MD41549",
+     "engine": "mariadb"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'{v}-#-# '"
+   ]
+  },
+  "Cf8162fb9": {
+   "bugs": [
+    {
+     "bug": "CT20683",
+     "engine": "cratedb"
+    }
+   ],
+   "key": [
+    "cratedb",
+    "GENERATE_SERIES",
+    "arg 1"
+   ]
+  },
+  "Cf85a86bd": {
+   "bugs": [
+    {
+     "bug": "NJ14057",
+     "engine": "neo4j"
+    }
+   ],
+   "key": [
+    "neo4j",
+    "clause",
+    "path selector SHORTEST k GROUPS"
+   ]
+  },
+  "Cf8de9edd": {
+   "bugs": [
+    {
+     "bug": "MN8055",
+     "engine": "monetdb"
+    }
+   ],
+   "key": [
+    "monetdb",
+    "TIMESTAMPDIFF_MIN",
+    "arg 1"
+   ]
+  },
+  "Cf8e37831": {
+   "bugs": [
+    {
+     "bug": "MD42306",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121803",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "statement",
+    "ddl",
+    "CREATE"
+   ]
+  },
+  "Cf9311c42": {
+   "bugs": [
+    {
+     "bug": "CR176244",
+     "engine": "cockroachdb"
+    }
+   ],
+   "key": [
+    "cockroach",
+    "digits in a string",
+    "'{v} January #'"
+   ]
+  },
+  "Cfa0ceda3": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTRIGHT",
+    "arg 5"
+   ]
+  },
+  "Cfa44f278": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSLICE",
+    "arg 7"
+   ]
+  },
+  "Cfaa33e51": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "digits in a string",
+    "'{v}'"
+   ]
+  },
+  "Cfc132c97": {
+   "bugs": [
+    {
+     "bug": "TD35813",
+     "engine": "tdengine"
+    }
+   ],
+   "key": [
+    "tdengine",
+    "statement",
+    "select",
+    "INSERT"
+   ]
+  },
+  "Cfd15d520": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "ARRAYSHIFTRIGHT",
+    "arg 6"
+   ]
+  },
+  "Cfd2b3278": {
+   "bugs": [
+    {
+     "bug": "MD42343",
+     "engine": "mariadb"
+    },
+    {
+     "bug": "MY121805",
+     "engine": "mysql"
+    }
+   ],
+   "key": [
+    "mysql-family",
+    "digits in a string",
+    "'/a/b[{v}]'"
+   ]
+  },
+  "Cfdd50c4d": {
+   "bugs": [
+    {
+     "bug": "CH125943",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "SUBSTRING",
+    "arg 2"
+   ]
+  },
+  "Cffcd2147": {
+   "bugs": [
+    {
+     "bug": "CH125942",
+     "engine": "clickhouse"
+    }
+   ],
+   "key": [
+    "clickhouse",
+    "TODECIMAL256",
+    "arg 1"
+   ]
+  }
+ },
+ "bugs": {
+  "CH125942": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125942",
+   "what": "DateTime64 precision 2^32+3 is 3"
+  },
+  "CH125943": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125943",
+   "what": "substring() length geq 2^63 negative"
+  },
+  "CH125944": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125944",
+   "what": "JSONExtract index 2^32+1 is 1"
+  },
+  "CH125945": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125945",
+   "what": "intExp10() exponent mod 2^32"
+  },
+  "CH125947": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125947",
+   "what": "timeSlots() slot size mod 2^32"
+  },
+  "CH125948": {
+   "checkers": [
+    "monotonic"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/125948",
+   "what": "icebergTruncate() returns a negative"
+  },
+  "CH132273": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/132273",
+   "what": "conv() takes base 2^32+k as k"
+  },
+  "CH132274": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/132274",
+   "what": "addDays() reads 2^64-3 as -3"
+  },
+  "CH132276": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/132276",
+   "what": "round() scale 2^64-k rounds left"
+  },
+  "CH134315": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "ClickHouse",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/ClickHouse/ClickHouse/issues/134315",
+   "what": "arrayResize() size geq 2^63 negative"
+  },
+  "CR176134": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CockroachDB",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/cockroachdb/cockroach/issues/176134",
+   "what": "SRID 4326+2^32 accepted as 4326"
+  },
+  "CR176135": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CockroachDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://github.com/cockroachdb/cockroach/issues/176135",
+   "what": "round() takes scale mod 2^32"
+  },
+  "CR176244": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CockroachDB",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/cockroachdb/cockroach/issues/176244",
+   "what": "to_date() field 2^64+k read as k"
+  },
+  "CT20682": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CrateDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/crate/crate/issues/20682",
+   "what": "LIMIT, OFFSET keep the low 32 bits"
+  },
+  "CT20683": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "CrateDB",
+   "sources": [
+    "catalog",
+    "stmt"
+   ],
+   "url": "https://github.com/crate/crate/issues/20683",
+   "what": "generate_series() row count cut to int"
+  },
+  "CT20684": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CrateDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/crate/crate/issues/20684",
+   "what": "interval seconds taken mod 2^32"
+  },
+  "CT20685": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "CrateDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/crate/crate/issues/20685",
+   "what": "BIGINT to BYTE keeps the low 32 bits"
+  },
+  "DB21107": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "Databend",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/databendlabs/databend/issues/21107",
+   "what": "to_decimal() takes scale mod 256"
+  },
+  "DR68123": {
+   "checkers": [
+    "arithmetic"
+   ],
+   "row": "Doris",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/apache/doris/issues/68123",
+   "what": "DECIMAL(38) SUM stores a wrong total"
+  },
+  "ES167389": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "Elasticsearch",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/elastic/elasticsearch/issues/167389",
+   "what": "TO_INTEGER(2^64-1) is -1"
+  },
+  "ES167390": {
+   "checkers": [
+    "monotonic"
+   ],
+   "row": "Elasticsearch",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://github.com/elastic/elasticsearch/issues/167390",
+   "what": "TBUCKET() count 2^63+6 acts as 6"
+  },
+  "LV1360": {
+   "checkers": [
+    "equivalence"
+   ],
+   "row": "LevelDB",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/google/leveldb/issues/1360",
+   "what": "Value near 2^32 bytes corrupts block"
+  },
+  "LV1362": {
+   "checkers": [
+    "crash"
+   ],
+   "row": "LevelDB",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/google/leveldb/issues/1362",
+   "what": "Key of 2^32-8 bytes crashes Get"
+  },
+  "LV1363": {
+   "checkers": [
+    "equivalence"
+   ],
+   "row": "LevelDB",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/google/leveldb/issues/1363",
+   "what": "Large value acknowledged, then lost"
+  },
+  "MD41546": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41546",
+   "what": "CONV() takes base 2^32+k as k"
+  },
+  "MD41547": {
+   "checkers": [
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41547",
+   "what": "SUBSTRING length cut in a view"
+  },
+  "MD41549": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41549",
+   "what": "Invalid date stored in strict mode"
+  },
+  "MD41570": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41570",
+   "what": "EXPORT_SET() bit count mod 2^32"
+  },
+  "MD41571": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41571",
+   "what": "SRID 2^32+4326 stored as 4326"
+  },
+  "MD41572": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-41572",
+   "what": "COLUMN_DELETE(2^32+1) deletes 1"
+  },
+  "MD42304": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42304",
+   "what": "SYSTEM_TIME interval 2^64-2 is -2"
+  },
+  "MD42305": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42305",
+   "what": "FORMAT() takes decimals mod 2^32"
+  },
+  "MD42306": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42306",
+   "what": "PARTITIONS 2^32+2 makes two"
+  },
+  "MD42320": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42320",
+   "what": "ST_PointN(2^32+1) gives point 1"
+  },
+  "MD42321": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42321",
+   "what": "Collation id 2^32+k selects k"
+  },
+  "MD42323": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42323",
+   "what": "ST_AsGeoJSON() decimals mod 2^32"
+  },
+  "MD42343": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42343",
+   "what": "XPath position wraps, overwrites doc"
+  },
+  "MD42370": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42370",
+   "what": "ST_GEOHASH() length 2^32+k is k"
+  },
+  "MD42371": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MariaDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://jira.mariadb.org/browse/MDEV-42371",
+   "what": "LEAD(2^64-2) looks two rows back"
+  },
+  "MN8055": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MonetDB",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/MonetDB/MonetDB/issues/8055",
+   "what": "date + interval: days mod 2^32"
+  },
+  "MN8063": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MonetDB",
+   "sources": [
+    "catalog",
+    "stmt"
+   ],
+   "url": "https://github.com/MonetDB/MonetDB/issues/8063",
+   "what": "json.filter() index mod 2^32"
+  },
+  "MY121508": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121508",
+   "what": "DATE_ADD of 2^64-2 goes back"
+  },
+  "MY121509": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121509",
+   "what": "CAST(2^64-2 AS TIME) is -2,s"
+  },
+  "MY121510": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121510",
+   "what": "CONV() takes base 2^32+k as k"
+  },
+  "MY121511": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121511",
+   "what": "FORMAT() takes decimals mod 2^32"
+  },
+  "MY121512": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121512",
+   "what": "ELT(2^32+1) gives argument 1"
+  },
+  "MY121513": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121513",
+   "what": "Invalid TIME stored in strict mode"
+  },
+  "MY121522": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121522",
+   "what": "REGEXP_INSTR() occurrence mod 2^32"
+  },
+  "MY121523": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121523",
+   "what": "ST_PointN(2^32+1) gives point 1"
+  },
+  "MY121524": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121524",
+   "what": "ST_Transform() SRID 2^32+k as k"
+  },
+  "MY121803": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121803",
+   "what": "PARTITIONS 2^32+2 makes two"
+  },
+  "MY121804": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121804",
+   "what": "Collation id 2^32+k selects k"
+  },
+  "MY121805": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121805",
+   "what": "XPath position wraps, overwrites doc"
+  },
+  "MY121806": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121806",
+   "what": "WEEK() mode with bit 31 set: mode 0"
+  },
+  "MY121876": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "MySQL",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://bugs.mysql.com/bug.php?id=121876",
+   "what": "Huge time_zone minutes accepted"
+  },
+  "NJ14056": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "Neo4j",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/neo4j/neo4j/issues/14056",
+   "what": "shortestPath() bound taken mod 2^32"
+  },
+  "NJ14057": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "Neo4j",
+   "sources": [
+    "context"
+   ],
+   "url": "https://github.com/neo4j/neo4j/issues/14057",
+   "what": "SHORTEST k count taken mod 2^32"
+  },
+  "PG19743": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "PostgreSQL",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://www.postgresql.org/message-id/19743-c48782d257b89819@postgresql.org",
+   "what": "crypt() uses 1000 rounds for 2^32+1000"
+  },
+  "SL0ee3d0": {
+   "checkers": [
+    "equivalence"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "context"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/0ee3d0537bbfc3f13ccfa0c70464d890dd87fa490e5025513d91d45245a1794f",
+   "what": "unicode() of U+FFFE gives 65533"
+  },
+  "SL1653f7": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/1653f7c7aa460875a39a5ea43c6f5a8648b80cc2f9aa9fa9cc6a06f91f63e6b9",
+   "what": "zipfile stores mtime mod 2^32"
+  },
+  "SL331b69": {
+   "checkers": [
+    "collision",
+    "monotonic",
+    "read-back"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "context"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/331b694bb571d8277c51ddff8ede61f64603bc690687b66aa2512992c38ca9e6",
+   "what": "rtree_i32 stores a point at 2^32 as 0"
+  },
+  "SL4e37c4": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/4e37c433556d1e6d8ca2cbbd79e0546aa9489cecdfe173109d44d39abcb50192",
+   "what": "decimal() rounds to N bmod 2^32 digits"
+  },
+  "SL81db45": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "context",
+    "harvest"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/81db45a543fbe0054553f286117af39f5170565618eb5f8e0d595b524611431d",
+   "what": "FTS3 snippet() column number wraps"
+  },
+  "SL9c3a6c": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "context"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/9c3a6cb5feaa9b1feb0ad5ced005c644a7e685e8dc1f81e8f0c2a4ca724e23e3",
+   "what": "FTS5 snippet() column index wraps"
+  },
+  "SLc361e0": {
+   "checkers": [
+    "read-back"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/c361e019fd8cfcefa171c35f2ce0f8e15499735d81da73c1f4638482c53fd7ff",
+   "what": "foreign_keys = 2^31 turns it off"
+  },
+  "SLce1b54": {
+   "checkers": [
+    "monotonic",
+    "read-back"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/ce1b54a6967e16050f37ce29477702f97ceeee323755183d030d49c373c834cf",
+   "what": "busy_timeout = 2^31 sets 0: no wait"
+  },
+  "SLe4de18": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/e4de184a63e5369e5f6db95bd3961387dae439658f470907fe9e21bfed9beb76",
+   "what": "geopoly_regular() vertex count wraps"
+  },
+  "SLf8520d": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "SQLite",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://sqlite.org/bugs/forumpost/f8520d1092da5b2b4cfbbba09398e9ea7b9443175a1fea82633d414a4bb3116b",
+   "what": "printf() * precision taken mod 2^32"
+  },
+  "SV139993": {
+   "checkers": [
+    "collision",
+    "monotonic",
+    "read-back"
+   ],
+   "row": "MongoDB",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://jira.mongodb.org/browse/SERVER-139993",
+   "what": "tcmalloc cache size 2^32 set as 0"
+  },
+  "TD35808": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "catalog",
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35808",
+   "what": "SUBSTR() position 2^32+1 read as 1"
+  },
+  "TD35809": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35809",
+   "what": "ts + (2^32+1)d is ts + 1 day"
+  },
+  "TD35810": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35810",
+   "what": "UNION ... LIMIT taken mod 2^32"
+  },
+  "TD35811": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35811",
+   "what": "EXTEND(2^32+1) accepted as EXTEND(1)"
+  },
+  "TD35812": {
+   "checkers": [
+    "monotonic"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35812",
+   "what": "VARCHAR(2^32+10) created as VARCHAR(10)"
+  },
+  "TD35813": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35813",
+   "what": "INSERT ... SELECT stores a wrapped value"
+  },
+  "TD35814": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "catalog"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35814",
+   "what": "LAG() default cut to the column width"
+  },
+  "TD35815": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TDengine",
+   "sources": [
+    "stmt"
+   ],
+   "url": "https://github.com/taosdata/TDengine/issues/35815",
+   "what": "TEXT VALUES wraps out-of-range values"
+  },
+  "TI71543": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "TiDB",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/pingcap/tidb/issues/71543",
+   "what": "LEFT() is empty at length 2^63"
+  },
+  "TI71995": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "TiDB",
+   "sources": [
+    "catalog",
+    "harvest"
+   ],
+   "url": "https://github.com/pingcap/tidb/issues/71995",
+   "what": "REPEAT() count geq 2^63 gives texttttextquotesingletextquotesingle"
+  },
+  "TI71996": {
+   "checkers": [
+    "collision"
+   ],
+   "row": "TiDB",
+   "sources": [
+    "harvest"
+   ],
+   "url": "https://github.com/pingcap/tidb/issues/71996",
+   "what": "ROUND() decimals 2^63 read as negative"
+  },
+  "TI72038": {
+   "checkers": [
+    "collision",
+    "monotonic"
+   ],
+   "row": "TiDB",
+   "sources": [
+    "harvest",
+    "stmt"
+   ],
+   "url": "https://github.com/pingcap/tidb/issues/72038",
+   "what": "REGEXP_INSTR() occurrence geq 2^63"
+  }
+ }
+}

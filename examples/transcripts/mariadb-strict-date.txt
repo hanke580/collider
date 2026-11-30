@@ -1,0 +1,57 @@
+# transcript of mariadb-strict-date.sql, run 2026-11-30 08:57:23 UTC
+# server: 13.0.2-MariaDB-ubu2604 (mariadb.org binary distribution) at 127.0.0.1:33406; global sql_mode: STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
+# every session below is a new connection to an empty scratch database; autocommit is on
+-- MariaDB: the date string '4294969296-11-21' is stored as 2000-11-21 in strict mode (MDEV-41549)
+
+===== session: 1: setup, controls, trigger (a new connection) =====
+MariaDB> SELECT @@SESSION.sql_mode;
++-------------------------------------------------------------------------------------------+
+| @@SESSION.sql_mode                                                                        |
++-------------------------------------------------------------------------------------------+
+| STRICT_TRANS_TABLES,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION |
++-------------------------------------------------------------------------------------------+
+1 row in set
+  warnings: none
+MariaDB> CREATE TABLE d (id INT PRIMARY KEY, x DATE) ENGINE=InnoDB;
+Query OK, 0 rows affected
+  warnings: none
+-- in-range control
+MariaDB> INSERT INTO d VALUES (1, '2000-11-21');
+Query OK, 1 row affected
+  warnings: none
+-- controls: years outside 0000..9999 are rejected in strict mode
+MariaDB> INSERT INTO d VALUES (2, '10000-11-21');
+ERROR 1292 (22007): Incorrect date value: '10000-11-21' for column `collider_case_studies`.`d`.`x` at row 1
+  warnings: Error 1292: Incorrect date value: '10000-11-21' for column `collider_case_studies`.`d`.`x` at row 1
+MariaDB> INSERT INTO d VALUES (3, '4294967295-11-21');
+ERROR 1292 (22007): Incorrect date value: '4294967295-11-21' for column `collider_case_studies`.`d`.`x` at row 1
+  warnings: Error 1292: Incorrect date value: '4294967295-11-21' for column `collider_case_studies`.`d`.`x` at row 1
+-- trigger: year 4294969296 = 2^32 + 2000
+MariaDB> INSERT INTO d VALUES (4, '4294969296-11-21');
+Query OK, 1 row affected
+  warnings: none
+MariaDB> SHOW WARNINGS;
+Empty set
+MariaDB> COMMIT;
+Query OK, 0 rows affected
+  warnings: none
+
+===== session: 2: read back (a new connection) =====
+MariaDB> SELECT * FROM d ORDER BY id;
++----+------------+
+| id | x          |
++----+------------+
+| 1  | 2000-11-21 |
+| 4  | 2000-11-21 |
++----+------------+
+2 rows in set
+  warnings: none
+-- downstream: a predicate and an aggregate see the stored value
+MariaDB> SELECT COUNT(*) AS rows_on_2000_11_21, MIN(id) AS first_id, MAX(id) AS last_id FROM d WHERE x = '2000-11-21';
++--------------------+----------+---------+
+| rows_on_2000_11_21 | first_id | last_id |
++--------------------+----------+---------+
+| 2                  | 1        | 4       |
++--------------------+----------+---------+
+1 row in set
+  warnings: none
